@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="lemon_select">Jur dang dipilih Buah e</string>
+    <string name="lemon_squeeze">Petik maneh ben diperes</string>
+    <string name="lemon_drink">petik lemon e ben diombe</string>
+    <string name="lemon_empty">petik en maneh lek pen nambah</string>
+    <string name="lemon_tree">Wit-Wit an Lemon</string>
+    <string name="lemon_description">Buah lemon</string>
+    <string name="lemonade_description">Sak gelas jus lemon</string>
+    <string name="empty_glass_description">jus e entek</string>
+
+</resources>
